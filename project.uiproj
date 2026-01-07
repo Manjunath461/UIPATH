@@ -1,0 +1,6 @@
+{
+  "Name": "tw6",
+  "ProjectType": "Process",
+  "Description": "syllabus extraction\r\n",
+  "MainFile": "Main.xaml"
+}
